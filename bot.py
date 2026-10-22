@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 import discord.ext.commands as commands
 from dotenv import load_dotenv
-
+#vkjnjvnbjvfn
 load_dotenv()
 
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN")
