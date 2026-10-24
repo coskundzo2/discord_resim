@@ -7,6 +7,7 @@ import numpy as np
 import discord.ext.commands as commands
 from dotenv import load_dotenv
 #vkjnjvnbjvfn
+#kvnbkjvfnb vn mjnnjb
 load_dotenv()
 
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN")
