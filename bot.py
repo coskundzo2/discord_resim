@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 import discord.ext.commands as commands
 from dotenv import load_dotenv
-#vkjnjvnbjvfn
+
 #kvnbkjvfnb vn mjnnjb
 load_dotenv()
 
